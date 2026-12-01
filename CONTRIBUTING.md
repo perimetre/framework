@@ -22,14 +22,16 @@ Working on UI:
 
 ## When to Create a Changeset
 
-Create a changeset when you:
+Every pull request needs a changeset: the `check-changeset` check fails one with no new file in `.changeset/`.
 
-- Add new features
-- Fix bugs
-- Make breaking changes
-- Update dependencies that affect consumers
+A change that releases a package needs a normal changeset, made with `pnpm changeset`:
 
-**Skip changesets for:**
+- New features
+- Bug fixes
+- Breaking changes
+- Dependency updates that affect consumers
+
+A change that releases nothing still needs one, made with `pnpm changeset --empty`:
 
 - Documentation-only changes
 - Internal tooling updates that don't affect published packages
@@ -245,22 +247,17 @@ This repository has a **pre-push hook** that validates changesets before you pus
 
 ### Bypassing the Hook
 
-If you need to bypass the validation (e.g., for documentation-only changes):
+If you need to push before the changeset is written:
 
 ```bash
 git push --no-verify
 ```
 
-**When to bypass:**
-
-- Documentation-only changes
-- CI/CD configuration updates
-- Changes that don't affect published packages
-- Work-in-progress branches (though creating a changeset is still recommended)
+The pull request still needs a changeset before it can merge.
 
 ### Hook Behavior
 
-The hook runs [`changeset status --since=origin/main`](https://github.com/changesets/changesets/blob/main/packages/cli/README.md#status), which fails when a package changed since `origin/main` has no changeset. When a change needs no release, add an empty changeset with `pnpm changeset --empty`, or push with `--no-verify`.
+The hook runs [`changeset status --since=origin/main`](https://github.com/changesets/changesets/blob/main/packages/cli/README.md#status), which fails when a package changed since `origin/main` has no changeset. When a change needs no release, add an empty changeset with `pnpm changeset --empty`. The hook does not run in CI, where the release workflow pushes a commit that deletes the changesets it applied.
 
 ## Best Practices
 
@@ -293,7 +290,7 @@ The hook runs [`changeset status --since=origin/main`](https://github.com/change
 **Pre-push hook blocking you?**
 
 - If you have package changes, create a changeset with `pnpm changeset`
-- If the change doesn't need a changeset (docs/config), use `git push --no-verify`
+- If the change releases nothing, add an empty changeset with `pnpm changeset --empty`
 - If the hook seems wrong, check your staged changes with `git diff origin/main...HEAD`
 
 ## Additional Resources
