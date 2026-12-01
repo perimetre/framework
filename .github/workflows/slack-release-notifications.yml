@@ -116,7 +116,7 @@ jobs:
             core.setOutput('blocks', JSON.stringify(blocks));
 
       - name: Send Slack notification
-        uses: slackapi/slack-github-action@v2.1.1
+        uses: slackapi/slack-github-action@v4.1.0
         with:
           method: chat.postMessage
           token: ${{ secrets.SLACK_BOT_TOKEN }}
