@@ -156,7 +156,7 @@ Say in your report what you could not check, such as a real phone or a screen re
 
 ## Maintaining
 
-- **UI SDK moved on:** follow `packages/ui-behaviors/docs/updating-ui-sdk.md`. The version is pinned exactly, and changing it is a breaking release.
+- **UI SDK moved on:** follow `packages/ui-behaviors/docs/updating-ui-sdk.md`. The version is pinned exactly. While UI SDK is in beta, changing it is a minor release.
 - **UI SDK now ships something that is here:** remove it from here in a major release, and say what replaces it in the changeset.
 - **A bug in a behaviour:** write the failing test first, beside the behaviour.
 - **Someone asks for a shared component:** build it in their app from a primitive. If the logic is new and a second project needs it, add the behaviour here and let each app render its own component.

@@ -49,6 +49,6 @@ The docs for each version ship inside the package, at `node_modules/@ui-sdk/core
    - **google**: suggestions and choosing one, markers drawing, selecting from a marker and from the list. Needs `VITE_GOOGLE_MAPS_API_KEY`.
 4. Update the "Status" table in the README, and the versions in its quick start prompt.
 5. Update the skill if a UI SDK change contradicts it.
-6. Add a changeset. Changing the pinned UI SDK version is a breaking change for apps, since they must move to the same version.
+6. Add a changeset. While UI SDK is in beta, a new pinned version is a minor release. Apps still move to the same version, so the changeset says which one.
 
 Apps then update `@perimetre/ui-behaviors`, `@ui-sdk/core` and their adapter together.
