@@ -26,9 +26,15 @@ Set up @perimetre/ui-behaviors in this React project. It needs React 19 or newer
    ui-behaviors skills if they're installed, and read
    node_modules/@perimetre/ui-behaviors/skills/ui-behaviors/SKILL.md and
    node_modules/@ui-sdk/react/docs/llms.txt.
-5. If you support skills, run:
-   npx skills@latest add vercel-labs/ui --skill ui-sdk
-   npx skills@latest add perimetre/framework --skill ui-behaviors
+5. Both packages ship their skill. If the project uses pnpm 12.11 or newer,
+   link them at the workspace root with:
+   pnpm approve @ui-sdk/core @perimetre/ui-behaviors -y
+   Commit pnpm-workspace.yaml and the .gitignore pnpm writes in each skills
+   folder, not the pnpm-* links. Never install these two with npx skills: it
+   copies them from GitHub, which can be ahead of the installed version. On
+   another package manager, read them from node_modules instead:
+   node_modules/@ui-sdk/core/skills/ui-sdk/SKILL.md and the ui-behaviors
+   SKILL.md from step 4.
 ```
 
 Then ask for a component:

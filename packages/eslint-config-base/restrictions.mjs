@@ -175,7 +175,18 @@ export const okFalseSyntax = [
   selector
 }));
 
-/** Code that is wrong in every project. */
+/**
+ * Code that is wrong in every project.
+ *
+ * A block that sets `no-restricted-syntax` (Oxlint:
+ * `perimetre/no-restricted-syntax`) replaces the options of every block before
+ * it for the files it matches, so a project adding its own selectors spreads
+ * this list first. Server files and tests get a different base list; scope a
+ * project block away from them, or it drops theirs.
+ * @example
+ * // A project bans more syntax in its components
+ * { files: ['src/components/**'], rules: { 'no-restricted-syntax': ['error', ...restrictedSyntax, ...projectSyntax] } }
+ */
 export const restrictedSyntax = [
   ...okFalseSyntax,
   // postgres-secure-connections.md: the certificate is always checked

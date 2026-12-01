@@ -64,6 +64,10 @@ export const ignorePatterns = [
   '.idea/',
   '.github/',
   '.claude/',
+  // Agent skills and their lockfile, written by `npx skills`, pnpm and Codex
+  '.agents/',
+  '.codex/',
+  'skills-lock.json',
   'test-results/',
   'playwright-report/',
   'next-env.d.ts',
