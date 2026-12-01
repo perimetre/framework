@@ -84,7 +84,7 @@ describe('createWpGraphql', () => {
     });
 
     const options = graphqlOptions(GetPosts);
-    const data = await new QueryClient().fetchQuery(options);
+    const data = await new QueryClient().query(options);
     expect(data).toEqual(GET_POSTS_DATA);
   });
 });

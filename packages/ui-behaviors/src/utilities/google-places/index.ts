@@ -5,8 +5,7 @@ import { importLibrary } from '@googlemaps/js-api-loader';
  * `PlaceDetailsError`. Narrow with `'ok' in result`.
  */
 export type PlaceDetailsResult =
-  | { ok: true; place: google.maps.places.Place }
-  | PlaceDetailsError;
+  { ok: true; place: google.maps.places.Place } | PlaceDetailsError;
 
 /**
  * What narrows the suggestions: Google's own request, without the text and

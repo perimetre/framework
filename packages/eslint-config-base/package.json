@@ -13,12 +13,12 @@
     "eslint-plugin-prettier": "^5.5.5",
     "eslint-plugin-sort-destructure-keys": "^3.0.0",
     "eslint-plugin-unicorn": "^65.0.0",
-    "prettier-eslint": "^16.4.2",
     "typescript-eslint": "^8.56.0"
   },
   "description": "Base ESLint configuration for Perimetre projects",
   "devDependencies": {
-    "eslint": "^9.39.2"
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3"
   },
   "exports": {
     ".": {

@@ -122,7 +122,7 @@ describe('createConcurrencyLimitFetch', () => {
       limited(`${ENDPOINT}?id=${String(id)}`)
     );
     await tick();
-    expect(cms.requests.length).toBe(2);
+    expect(cms.requests).toHaveLength(2);
 
     for (let answered = 0; answered < 5; answered++) {
       cms.requests[answered]?.respond({ data: { answered } });
@@ -189,7 +189,7 @@ describe('createConcurrencyLimitFetch', () => {
     for (const id of [1, 2, 3, 4]) void limited(`${ENDPOINT}?id=${String(id)}`);
     await tick();
 
-    expect(cms.requests.length).toBe(4);
+    expect(cms.requests).toHaveLength(4);
     for (const request of cms.requests) request.respond({ data: {} });
   });
 
@@ -269,7 +269,7 @@ describe('a queued request keeps its caller’s deadline', () => {
     expect(
       await outcome(limited(ENDPOINT, { signal: AbortSignal.abort() }))
     ).toBe('threw');
-    expect(cms.requests.length).toBe(0);
+    expect(cms.requests).toHaveLength(0);
   });
 });
 
@@ -558,7 +558,7 @@ describe('createWpGraphql({ maxConcurrentRequests })', () => {
 
     expect(queued).toBeInstanceOf(RequestTimeoutError);
     // It timed out in line: it never reached the origin.
-    expect(cms.requests.length).toBe(1);
+    expect(cms.requests).toHaveLength(1);
     cms.requests[0]?.respond({ data: { posts: [] } });
     expect(await held).toStrictEqual({ posts: [] });
   });

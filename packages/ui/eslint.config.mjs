@@ -73,6 +73,22 @@ const eslintConfig = defineConfig([
     rules: {
       '@typescript-eslint/no-unsafe-type-assertion': 'off'
     }
+  },
+  // Rules newer releases of react-hooks and typescript-eslint added. The
+  // package is deprecated, so its components keep the code they have
+  {
+    rules: {
+      '@typescript-eslint/no-generated-empty-object-type': 'off',
+      'react-hooks/immutability': 'off',
+      'react-hooks/refs': 'off',
+      'react-hooks/set-state-in-effect': 'off'
+    }
+  },
+  {
+    files: ['vite.config.ts'],
+    rules: {
+      '@typescript-eslint/no-deprecated': 'off'
+    }
   }
 ]);
 

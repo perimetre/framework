@@ -7,7 +7,8 @@
   },
   "description": "React ESLint configuration for Perimetre projects",
   "devDependencies": {
-    "eslint": "^9.39.2"
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3"
   },
   "exports": {
     ".": {

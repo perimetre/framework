@@ -1,1 +1,1 @@
-pnpm exec pls-changeset-me check
+pnpm exec changeset status --since=origin/main

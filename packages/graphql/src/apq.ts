@@ -168,11 +168,7 @@ export type GraphqlResponseOutcome = {
  * `'post'` rather than the GET that missed.
  */
 export type GraphqlTransport =
-  | 'apq-get'
-  | 'apq-register-post'
-  | 'post'
-  | 'trusted-get'
-  | 'trusted-post';
+  'apq-get' | 'apq-register-post' | 'post' | 'trusted-get' | 'trusted-post';
 
 /**
  * Builds the {@link GraphqlRequestContext} for a document — the single place
@@ -436,7 +432,7 @@ const buildApqGetUrl = (
   const url = new URL(endpoint);
   url.searchParams.set('queryId', hash);
   url.searchParams.set('operationName', operationName);
-  if (variables && Object.keys(variables as object).length > 0) {
+  if (variables && Object.keys(variables).length > 0) {
     url.searchParams.set('variables', JSON.stringify(variables));
   }
   applyEdgeCacheParam(url, edgeCache);

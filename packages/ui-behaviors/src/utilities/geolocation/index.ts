@@ -5,8 +5,7 @@ import type { GeoPosition } from '../geo/index.js';
  * `GeolocationError`. Narrow with `'ok' in result`.
  */
 export type GeolocationResult =
-  | { ok: true; position: GeoPosition }
-  | GeolocationError;
+  { ok: true; position: GeoPosition } | GeolocationError;
 
 /**
  * Why a request for the user's position failed.

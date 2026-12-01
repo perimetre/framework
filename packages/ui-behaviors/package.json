@@ -2,7 +2,7 @@
   "description": "UI behaviours and primitives for Perimetre projects, built on UI SDK. Apps own their components; this owns what they are made of",
   "devDependencies": {
     "@googlemaps/js-api-loader": "^2.0.2",
-    "@happy-dom/global-registrator": "^20.0.0",
+    "@happy-dom/global-registrator": "^21.0.4",
     "@ladle/react": "^5.1.1",
     "@perimetre/eslint-config-base": "workspace:*",
     "@perimetre/eslint-config-react": "workspace:*",
