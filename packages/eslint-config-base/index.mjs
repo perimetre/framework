@@ -66,6 +66,12 @@ export default defineConfig(
     'schema.graphql',
     '.claude/',
     '**/.claude/**',
+    // Agent skills and their lockfile, written by `npx skills`, pnpm and Codex
+    '.agents/',
+    '**/.agents/**',
+    '.codex/',
+    '**/.codex/**',
+    'skills-lock.json',
     '.wrangler/',
     '**/.wrangler/**',
     '.turbo/',
