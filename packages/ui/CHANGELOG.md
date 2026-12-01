@@ -1,5 +1,13 @@
 # @perimetre/ui
 
+## 16.13.4
+
+### Patch Changes
+
+- Updated dependencies [c891b38]
+  - @perimetre/helpers@6.1.0
+  - @perimetre/icons@0.0.4
+
 ## 16.13.3
 
 ### Patch Changes
