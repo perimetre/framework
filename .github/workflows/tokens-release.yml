@@ -54,7 +54,7 @@ jobs:
           sed -i "s/^          //" ".changeset/tokens-update-${CHANGESET_ID}.md"
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Setup Node.js
         uses: actions/setup-node@v6
@@ -67,7 +67,7 @@ jobs:
         uses: oven-sh/setup-bun@v2
 
       - name: Cache Turborepo
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             .turbo
