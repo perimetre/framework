@@ -1,5 +1,12 @@
 # @perimetre/eslint-config-trpc
 
+## 0.1.12
+
+### Patch Changes
+
+- Updated dependencies [96e2f64]
+  - @perimetre/eslint-config-base@0.3.1
+
 ## 0.1.11
 
 ### Patch Changes
