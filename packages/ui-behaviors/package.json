@@ -11,8 +11,8 @@
     "@types/google.maps": "^3.58.1",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "@ui-sdk/core": "0.1.0-beta.17",
-    "@ui-sdk/react": "0.1.0-beta.17",
+    "@ui-sdk/core": "0.1.0-beta.23",
+    "@ui-sdk/react": "0.1.0-beta.23",
     "cn": "0.5.2",
     "eslint": "^9.39.2",
     "eslint-plugin-jsx-a11y": "^6.10.2",
@@ -42,7 +42,7 @@
   "peerDependencies": {
     "@googlemaps/js-api-loader": ">=2",
     "@types/google.maps": ">=3.58",
-    "@ui-sdk/core": "0.1.0-beta.17",
+    "@ui-sdk/core": "0.1.0-beta.23",
     "react": ">=18"
   },
   "peerDependenciesMeta": {
