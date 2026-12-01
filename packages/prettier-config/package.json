@@ -4,6 +4,9 @@
     "prettier-plugin-tailwindcss": "^0.7.2"
   },
   "description": "Prettier configuration for Perimetre projects",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
   "exports": "./index.js",
   "files": [
     "index.js"

@@ -414,7 +414,7 @@ export const createTimeoutFetch = ({
 
   // Cast: see `createInstrumentedFetch` — bun-types' `typeof fetch` requires
   // `preconnect`.
-  return (async (
+  return async (
     input: Parameters<typeof fetch>[0],
     init?: Parameters<typeof fetch>[1]
   ) => {
@@ -439,7 +439,7 @@ export const createTimeoutFetch = ({
       }
       throw error;
     }
-  }) as typeof fetch;
+  };
 };
 
 /**
@@ -617,7 +617,7 @@ export const createConcurrencyLimitFetch = ({
 
   // Cast: see `createInstrumentedFetch` — bun-types' `typeof fetch` requires
   // `preconnect`.
-  return (async (
+  return async (
     input: Parameters<typeof fetch>[0],
     init?: Parameters<typeof fetch>[1]
   ) => {
@@ -650,7 +650,7 @@ export const createConcurrencyLimitFetch = ({
     } finally {
       release();
     }
-  }) as typeof fetch;
+  };
 };
 
 /**
@@ -772,7 +772,7 @@ export const createRetryFetch = ({
 }): typeof fetch => {
   // Cast: see `createInstrumentedFetch` — bun-types' `typeof fetch` requires
   // `preconnect`.
-  return (async (
+  return async (
     input: Parameters<typeof fetch>[0],
     init?: Parameters<typeof fetch>[1]
   ) => {
@@ -840,7 +840,7 @@ export const createRetryFetch = ({
 
       return response;
     }
-  }) as typeof fetch;
+  };
 };
 
 /**

@@ -6,7 +6,8 @@
   "description": "React Oxlint configuration for Perimetre projects",
   "devDependencies": {
     "@perimetre/oxlint-config-base": "workspace:*",
-    "oxlint": "^1.95.0"
+    "oxlint": "^1.95.0",
+    "typescript": "^5.9.3"
   },
   "engines": {
     "node": ">=22.18.0"

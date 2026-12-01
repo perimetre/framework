@@ -62,7 +62,7 @@ const buildGetUrl = (
   const url = new URL(endpoint);
   url.searchParams.set('queryId', id);
   url.searchParams.set('operationName', operationName);
-  if (variables && Object.keys(variables as object).length > 0) {
+  if (variables && Object.keys(variables).length > 0) {
     url.searchParams.set('variables', JSON.stringify(variables));
   }
   applyEdgeCacheParam(url, edgeCache);

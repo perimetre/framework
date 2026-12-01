@@ -241,7 +241,7 @@ This repository has a **pre-push hook** that validates changesets before you pus
 
 - **What it does**: Checks if you have changesets for modified packages
 - **When it runs**: Automatically before `git push`
-- **What happens**: Prompts you to create a changeset if one is missing
+- **What happens**: Fails the push if a changed package has no changeset
 
 ### Bypassing the Hook
 
@@ -260,12 +260,7 @@ git push --no-verify
 
 ### Hook Behavior
 
-The hook uses `pls-changeset-me` which:
-
-1. Detects modified packages in your commits
-2. Checks if corresponding changesets exist
-3. Prompts you to create one if missing
-4. Allows you to skip if the change doesn't need a changeset
+The hook runs [`changeset status --since=origin/main`](https://github.com/changesets/changesets/blob/main/packages/cli/README.md#status), which fails when a package changed since `origin/main` has no changeset. When a change needs no release, add an empty changeset with `pnpm changeset --empty`, or push with `--no-verify`.
 
 ## Best Practices
 

@@ -70,11 +70,7 @@ export type LocatorController = {
  * focus and marker reasons aren't in the shared vocabulary.
  */
 export type LocatorHighlightedChangeReason =
-  | 'imperative'
-  | 'item-focus'
-  | 'item-hover'
-  | 'marker-focus'
-  | 'marker-hover';
+  'imperative' | 'item-focus' | 'item-hover' | 'marker-focus' | 'marker-hover';
 
 /** Options for a controller's `setHighlighted`. */
 export type LocatorHighlightedOptions =
@@ -130,9 +126,7 @@ export type LocatorOptions = {
  * the shared vocabulary.
  */
 export type LocatorValueChangeReason =
-  | 'imperative'
-  | 'item-press'
-  | 'marker-press';
+  'imperative' | 'item-press' | 'marker-press';
 
 /** Options for a controller's `setValue`. */
 export type LocatorValueOptions = ChangeOptions<LocatorValueChangeReason>;

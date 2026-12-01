@@ -43,7 +43,7 @@
     "concurrently": "^9.2.1",
     "eslint": "^9.39.2",
     "eslint-plugin-jsx-a11y": "^6.10.2",
-    "glob": "^13.0.5",
+    "glob": "^14.0.6",
     "motion": "^12.34.1",
     "postcss-cli": "^11.0.1",
     "tsdown": "0.20.3",

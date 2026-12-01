@@ -12,7 +12,7 @@ Everything around the form is the least that makes it run, and is not a pattern 
 - **The submission.** Submitting prints the parsed values. Services, server actions, server-side errors and i18n are covered by the Périmètre forms convention and the `trpc` example.
 - **The repeated field markup.** Each field spells out its `Field`, `FieldLabel` and `FieldError` so the UI SDK parts are visible. A project is free to wrap them.
 
-UI SDK is in beta (`0.1.0-beta.17` is pinned here) and its API may change.
+UI SDK is in beta (`0.1.0-beta.23` is pinned here) and its API may change.
 
 ---
 

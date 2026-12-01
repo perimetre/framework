@@ -15,8 +15,8 @@ Set up @perimetre/ui-behaviors in this React project. It needs React 19 or newer
 
 1. Check that .npmrc has `@perimetre:registry=https://npm.pkg.github.com`. If it
    doesn't, or the install is refused, stop and ask me.
-2. Install @perimetre/ui-behaviors, @ui-sdk/core@0.1.0-beta.17,
-   @ui-sdk/react@0.1.0-beta.17 and cn with the project's package manager. The
+2. Install @perimetre/ui-behaviors, @ui-sdk/core@0.1.0-beta.23,
+   @ui-sdk/react@0.1.0-beta.23 and cn with the project's package manager. The
    UI SDK version must be exactly that one. If a release-age policy blocks the
    install, stop and ask me instead of changing it.
 3. Put `@layer ui-sdk;` at the top of the global stylesheet, above
@@ -64,9 +64,9 @@ UI SDK is in beta. Its first release was on 2026-11-12.
 
 |                              |                                |
 | ---------------------------- | ------------------------------ |
-| Built against                | `@ui-sdk/core` `0.1.0-beta.17` |
-| That version published       | 2026-11-24                     |
-| Last reviewed against UI SDK | 2026-11-25                     |
+| Built against                | `@ui-sdk/core` `0.1.0-beta.23` |
+| That version published       | 2026-11-30                     |
+| Last reviewed against UI SDK | 2026-12-01                     |
 
 An app installs that exact version of UI SDK. A newer one arrives as a release of this package. Check with `npm view @ui-sdk/core version time.modified`, then follow [Updating UI SDK](docs/updating-ui-sdk.md).
 
