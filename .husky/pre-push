@@ -1,1 +1,5 @@
+# The changeset check is for people pushing work. In CI, the Changesets
+# release step pushes a commit that deletes the changesets it applied
+[ -n "$CI" ] && exit 0
+
 pnpm exec changeset status --since=origin/main
