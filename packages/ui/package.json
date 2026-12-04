@@ -1,7 +1,6 @@
 {
   "dependencies": {
     "@headlessui/react": "^2.2.9",
-    "@ladle/react": "^5.1.1",
     "@mediamonks/fast-image-sequence": "^2.0.1",
     "@perimetre/classnames": "workspace:*",
     "@perimetre/helpers": "workspace:*",
@@ -31,6 +30,7 @@
   "description": "A reusable UI library with composable themes",
   "devDependencies": {
     "@googlemaps/js-api-loader": "^2.0.2",
+    "@ladle/react": "^5.1.1",
     "@perimetre/eslint-config-base": "workspace:*",
     "@perimetre/eslint-config-react": "workspace:*",
     "@perimetre/prettier-config": "workspace:*",
@@ -88,16 +88,12 @@
   "module": "./dist/es/index.js",
   "name": "@perimetre/ui",
   "peerDependencies": {
-    "@googlemaps/google-maps-services-js": ">= 3.0.0",
     "@googlemaps/js-api-loader": ">= 2.0.0",
     "motion": "^12.0.0",
     "react": ">= 19.0",
     "react-dom": ">= 19.0"
   },
   "peerDependenciesMeta": {
-    "@googlemaps/google-maps-services-js": {
-      "optional": true
-    },
     "@googlemaps/js-api-loader": {
       "optional": true
     }

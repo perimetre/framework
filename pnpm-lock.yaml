@@ -433,15 +433,9 @@ importers:
 
   packages/ui:
     dependencies:
-      '@googlemaps/google-maps-services-js':
-        specifier: '>= 3.0.0'
-        version: 3.4.2
       '@headlessui/react':
         specifier: ^2.2.9
         version: 2.2.10(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@ladle/react':
-        specifier: ^5.1.1
-        version: 5.1.1(@swc/helpers@0.5.24)(@types/node@24.19.4)(@types/react@19.3.3)(jiti@2.7.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(typescript@5.9.3)(yaml@2.9.1)
       '@mediamonks/fast-image-sequence':
         specifier: ^2.0.1
         version: 2.2.0(react@19.3.1)
@@ -521,6 +515,9 @@ importers:
       '@googlemaps/js-api-loader':
         specifier: ^2.0.2
         version: 2.1.3
+      '@ladle/react':
+        specifier: ^5.1.1
+        version: 5.1.1(@swc/helpers@0.5.24)(@types/node@24.19.4)(@types/react@19.3.3)(jiti@2.7.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(typescript@5.9.3)(yaml@2.9.1)
       '@perimetre/eslint-config-base':
         specifier: workspace:*
         version: link:../eslint-config-base
@@ -1871,22 +1868,10 @@ packages:
         integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
       }
 
-  '@googlemaps/google-maps-services-js@3.4.2':
-    resolution:
-      {
-        integrity: sha512-QjxiJSt8woyPaaQIUUDNL1nRfCEXTiv8KfJSNq/YzKEUVXABT75GLG+Zo267UwOcq70n8OsZbaro5VrY962mJg==
-      }
-
   '@googlemaps/js-api-loader@2.1.3':
     resolution:
       {
         integrity: sha512-1t6umwRufEGzIPjHPjPeuuY1dCal0zU2bZeomkf4OA0MprFdlKCnXY3zeFkzDaCvKjwbFubeapm61P5+EbrAoA==
-      }
-
-  '@googlemaps/url-signature@1.0.40':
-    resolution:
-      {
-        integrity: sha512-Gme3JxGZWQ4NVpATajSpS2/inQzhUxRvr/FK6IFpcC7AHOAmx8blI0y1/Qi2jqil+WoQ3TkEqq/MaKVtuV68RQ==
       }
 
   '@graphql-eslint/eslint-plugin@4.4.2':
@@ -6251,20 +6236,6 @@ packages:
     engines: { node: '>=0.4.0' }
     hasBin: true
 
-  agent-base@6.0.2:
-    resolution:
-      {
-        integrity: sha512-RZNwNclF7+MS/8bDg70amg32dyeZGZxiDuQmZxKLAlQjr3jGyLx+4Kkk58UO7D2QdgFIQCovuSuZESne6RG6XQ==
-      }
-    engines: { node: '>= 6.0.0' }
-
-  agentkeepalive@4.6.0:
-    resolution:
-      {
-        integrity: sha512-kja8j7PjmncONqaTsB8fQ+wE2mSU2DJ9D4XKoJ5PFWIdRMa6SLSN1ff4mOr4jCbfRSsxR4keIiySJU0N9T5hIQ==
-      }
-    engines: { node: '>= 8.0.0' }
-
   ajv-draft-04@1.0.0:
     resolution:
       {
@@ -6515,12 +6486,6 @@ packages:
       }
     engines: { node: '>= 0.4' }
 
-  asynckit@0.4.0:
-    resolution:
-      {
-        integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==
-      }
-
   available-typed-arrays@1.0.7:
     resolution:
       {
@@ -6534,12 +6499,6 @@ packages:
         integrity: sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ==
       }
     engines: { node: '>=4' }
-
-  axios@1.21.1:
-    resolution:
-      {
-        integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==
-      }
 
   axobject-query@4.1.0:
     resolution:
@@ -6938,13 +6897,6 @@ packages:
         integrity: sha512-twmVoizEW7ylZSN32OgKdXRmo1qg+wT5/6C3xu5b9QsWzSFAhHLn2xd8ro0diCsKfCj1RdaTP/nrcW+vAoQPIw==
       }
 
-  combined-stream@1.0.8:
-    resolution:
-      {
-        integrity: sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==
-      }
-    engines: { node: '>= 0.8' }
-
   comma-separated-tokens@2.0.3:
     resolution:
       {
@@ -7136,13 +7088,6 @@ packages:
       }
     engines: { node: '>= 8' }
 
-  crypto-js@4.2.0:
-    resolution:
-      {
-        integrity: sha512-KALDyEYgpY+Rlob/iriUtjV6d5Eq+Y191A5g4UqLAi8CyGP9N1+FdVbkc1SxKc2r4YAYqG8JzO2KGL+AizD70Q==
-      }
-    deprecated: Active development of CryptoJS has been discontinued. This library is no longer maintained.
-
   css-selector-parser@3.3.0:
     resolution:
       {
@@ -7274,13 +7219,6 @@ packages:
         integrity: sha512-GtpQYB283KrPp6nRw50q3U9/VfOutZOe103qlN7BPP6Ad27xYnOIWv4lPzo8HCAL+mMZofJ9KEy30fq6MfaK6Q==
       }
 
-  decode-uri-component@0.2.2:
-    resolution:
-      {
-        integrity: sha512-FqUYQ+8o158GyGTrMFJms9qh3CqTKvAqgqsTnkLI8sKu0028orqBhxNMFkFen0zGyg6epACD32pjVk58ngIErQ==
-      }
-    engines: { node: '>=0.10' }
-
   decode-uri-component@0.5.1:
     resolution:
       {
@@ -7347,13 +7285,6 @@ packages:
       {
         integrity: sha512-7z22QmUWiQ/2d0KkdYmANbRUVABpZ9SNYyH5vx6PZ+nE5bcC0l7uFvEfHlyld/HcGBFTL536ClDt3DEcSlEJAQ==
       }
-
-  delayed-stream@1.0.0:
-    resolution:
-      {
-        integrity: sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==
-      }
-    engines: { node: '>=0.4.0' }
 
   delegates@1.0.0:
     resolution:
@@ -8254,13 +8185,6 @@ packages:
       }
     engines: { node: '>=8' }
 
-  filter-obj@1.1.0:
-    resolution:
-      {
-        integrity: sha512-8rXg1ZnX7xzy2NGDVkBVaAy+lSlPNwad13BtgSlLuxfIslyt5Vg64U7tFcCt4WS1R0hvtnQybT/IyCkGZ3DpXQ==
-      }
-    engines: { node: '>=0.10.0' }
-
   filter-obj@5.1.0:
     resolution:
       {
@@ -8302,31 +8226,12 @@ packages:
         integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==
       }
 
-  follow-redirects@1.16.3:
-    resolution:
-      {
-        integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==
-      }
-    engines: { node: '>=4.0' }
-    peerDependencies:
-      debug: '*'
-    peerDependenciesMeta:
-      debug:
-        optional: true
-
   for-each@0.3.5:
     resolution:
       {
         integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==
       }
     engines: { node: '>= 0.4' }
-
-  form-data@4.0.6:
-    resolution:
-      {
-        integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==
-      }
-    engines: { node: '>= 6' }
 
   formdata-polyfill@4.0.10:
     resolution:
@@ -8851,25 +8756,12 @@ packages:
       }
     engines: { node: '>= 0.6' }
 
-  https-proxy-agent@5.0.1:
-    resolution:
-      {
-        integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==
-      }
-    engines: { node: '>= 6' }
-
   human-id@4.2.2:
     resolution:
       {
         integrity: sha512-Z+8unD6em/MJwyrkWQ2M3wygRGI1+MztbutiNwk1DCuEPXOZRWGjtcMPZYP1exY9iNZMhd7ZOSMQSo9WYtiQRw==
       }
     hasBin: true
-
-  humanize-ms@1.2.1:
-    resolution:
-      {
-        integrity: sha512-Fl70vYtsAFb/C06PTS9dZBo7ihau+Tu/DNCk/OyHhea07S+aeMWpFFkUaXRa8fI+ScZbEI8dfSxwY7gxZ9SAVQ==
-      }
 
   husky@9.1.7:
     resolution:
@@ -11014,13 +10906,6 @@ packages:
         integrity: sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==
       }
 
-  proxy-from-env@2.1.0:
-    resolution:
-      {
-        integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==
-      }
-    engines: { node: '>=10' }
-
   punycode@1.4.1:
     resolution:
       {
@@ -11052,13 +10937,6 @@ packages:
       {
         integrity: sha512-5xZacEEufv3HSTPQuchrvV6soaiACMFnq1H8wkVioctoH3TRha9Sz66lOxRwPK/qZj7HPiSveih9yAyh98gvqA==
       }
-
-  query-string@7.1.3:
-    resolution:
-      {
-        integrity: sha512-hh2WYhq4fi8+b+/2Kg9CEge4fDPvHS534aOOvOZeQ3+Vf2mCFsaFBYj0i+iXcAq6I9Vzp5fjMFBlONvayDC1qg==
-      }
-    engines: { node: '>=6' }
 
   query-string@9.5.1:
     resolution:
@@ -11388,15 +11266,6 @@ packages:
         integrity: sha512-oMA2dcrw6u0YfxJQXm342bFKX/E4sG9rbTzO9ptUcR/e8A33cHuvStiYOwH7fszkZlZ1z/ta9AAoPk2F4qIOHA==
       }
     engines: { node: '>=18' }
-
-  retry-axios@2.6.0:
-    resolution:
-      {
-        integrity: sha512-pOLi+Gdll3JekwuFjXO3fTq+L9lzMQGcSq7M5gIjExcl3Gu1hd4XXuf5o3+LuSBsaULQH7DiNbsqPd1chVpQGQ==
-      }
-    engines: { node: '>=10.7.0' }
-    peerDependencies:
-      axios: '*'
 
   rettime@0.11.13:
     resolution:
@@ -11776,13 +11645,6 @@ packages:
         integrity: sha512-cLS9TtWkIQFyLkJ3/5aFQAOHOSKTlOs/7WDut/XPSdjom1fJhUdkepeJAKXa9Y05+FabHd0sti+Et559vDtkpQ==
       }
 
-  split-on-first@1.1.0:
-    resolution:
-      {
-        integrity: sha512-43ZssAJaMusuKWL8sKUBQXHWOpq8d6CfN/u1p4gUzfJkM05C8rxTmYrkIPTXapZpORA6LkkzcUulJ8FqA7Uudw==
-      }
-    engines: { node: '>=6' }
-
   split-on-first@3.0.0:
     resolution:
       {
@@ -11841,13 +11703,6 @@ packages:
       {
         integrity: sha512-vMgjE/GGEPEFnhFub6pa4FmJBRBVOLpIII2hvCZ8Kzb7K0hlHo7mQv6xYrBvCL2LtAIBwFUK8wvuJgTVSQ5MFQ==
       }
-
-  strict-uri-encode@2.0.0:
-    resolution:
-      {
-        integrity: sha512-QwiXZgpRcKkhTj2Scnn++4PKtWsH0kpzZ62L2R6c/LUVYv7hVnZqcg2+sMuT6R7Jusu1vviK/MFsu6kNJfWlEQ==
-      }
-    engines: { node: '>=4' }
 
   string-argv@0.3.2:
     resolution:
@@ -13696,24 +13551,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@googlemaps/google-maps-services-js@3.4.2':
-    dependencies:
-      '@googlemaps/url-signature': 1.0.40
-      agentkeepalive: 4.6.0
-      axios: 1.21.1
-      query-string: 7.1.3
-      retry-axios: 2.6.0(axios@1.21.1)
-    transitivePeerDependencies:
-      - debug
-      - supports-color
-
   '@googlemaps/js-api-loader@2.1.3':
     dependencies:
       '@types/google.maps': 3.67.0
-
-  '@googlemaps/url-signature@1.0.40':
-    dependencies:
-      crypto-js: 4.2.0
 
   '@graphql-eslint/eslint-plugin@4.4.2(@types/node@25.9.12)(eslint@9.39.5(jiti@2.7.0))(graphql@16.15.0)(typescript@6.0.3)':
     dependencies:
@@ -16568,16 +16408,6 @@ snapshots:
 
   acorn@8.19.0: {}
 
-  agent-base@6.0.2:
-    dependencies:
-      debug: 4.4.3
-    transitivePeerDependencies:
-      - supports-color
-
-  agentkeepalive@4.6.0:
-    dependencies:
-      humanize-ms: 1.2.1
-
   ajv-draft-04@1.0.0(ajv@8.20.0):
     optionalDependencies:
       ajv: 8.20.0
@@ -16743,23 +16573,11 @@ snapshots:
 
   async-function@1.0.0: {}
 
-  asynckit@0.4.0: {}
-
   available-typed-arrays@1.0.7:
     dependencies:
       possible-typed-array-names: 1.1.0
 
   axe-core@4.14.1: {}
-
-  axios@1.21.1:
-    dependencies:
-      follow-redirects: 1.16.3
-      form-data: 4.0.6
-      https-proxy-agent: 5.0.1
-      proxy-from-env: 2.1.0
-    transitivePeerDependencies:
-      - debug
-      - supports-color
 
   axobject-query@4.1.0: {}
 
@@ -16961,10 +16779,6 @@ snapshots:
 
   colorjs.io@0.5.2: {}
 
-  combined-stream@1.0.8:
-    dependencies:
-      delayed-stream: 1.0.0
-
   comma-separated-tokens@2.0.3: {}
 
   commander@12.1.0: {}
@@ -17066,8 +16880,6 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  crypto-js@4.2.0: {}
-
   css-selector-parser@3.3.0: {}
 
   cssesc@3.0.0: {}
@@ -17131,8 +16943,6 @@ snapshots:
     dependencies:
       character-entities: 2.0.2
 
-  decode-uri-component@0.2.2: {}
-
   decode-uri-component@0.5.1: {}
 
   deep-equal@1.0.1: {}
@@ -17163,8 +16973,6 @@ snapshots:
       object-keys: 1.1.1
 
   defu@6.1.7: {}
-
-  delayed-stream@1.0.0: {}
 
   delegates@1.0.0: {}
 
@@ -17898,8 +17706,6 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  filter-obj@1.1.0: {}
-
   filter-obj@5.1.0: {}
 
   find-up-simple@1.0.1: {}
@@ -17921,19 +17727,9 @@ snapshots:
 
   flatted@3.5.1: {}
 
-  follow-redirects@1.16.3: {}
-
   for-each@0.3.5:
     dependencies:
       is-callable: 1.2.7
-
-  form-data@4.0.6:
-    dependencies:
-      asynckit: 0.4.0
-      combined-stream: 1.0.8
-      es-set-tostringtag: 2.1.0
-      hasown: 2.0.4
-      mime-types: 2.1.35
 
   formdata-polyfill@4.0.10:
     dependencies:
@@ -18345,18 +18141,7 @@ snapshots:
       statuses: 1.5.0
       toidentifier: 1.0.1
 
-  https-proxy-agent@5.0.1:
-    dependencies:
-      agent-base: 6.0.2
-      debug: 4.4.3
-    transitivePeerDependencies:
-      - supports-color
-
   human-id@4.2.2: {}
-
-  humanize-ms@1.2.1:
-    dependencies:
-      ms: 2.1.3
 
   husky@9.1.7: {}
 
@@ -19843,8 +19628,6 @@ snapshots:
 
   property-information@7.2.0: {}
 
-  proxy-from-env@2.1.0: {}
-
   punycode@1.4.1: {}
 
   punycode@2.3.1: {}
@@ -19857,13 +19640,6 @@ snapshots:
   quansync@0.2.11: {}
 
   quansync@1.0.0: {}
-
-  query-string@7.1.3:
-    dependencies:
-      decode-uri-component: 0.2.2
-      filter-obj: 1.1.0
-      split-on-first: 1.1.0
-      strict-uri-encode: 2.0.0
 
   query-string@9.5.1:
     dependencies:
@@ -20173,10 +19949,6 @@ snapshots:
     dependencies:
       onetime: 7.0.0
       signal-exit: 4.1.0
-
-  retry-axios@2.6.0(axios@1.21.1):
-    dependencies:
-      axios: 1.21.1
 
   rettime@0.11.13: {}
 
@@ -20511,8 +20283,6 @@ snapshots:
 
   spdx-license-ids@3.0.24: {}
 
-  split-on-first@1.1.0: {}
-
   split-on-first@3.0.0: {}
 
   sprintf-js@1.0.3: {}
@@ -20535,8 +20305,6 @@ snapshots:
       component-emitter: 2.0.0
 
   strict-event-emitter@0.5.1: {}
-
-  strict-uri-encode@2.0.0: {}
 
   string-argv@0.3.2: {}
 
